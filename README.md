@@ -1,0 +1,1 @@
+![Pequeño Buscaminas](docs/Pequenobuscaminas.pdf)
